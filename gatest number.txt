@@ -1,0 +1,26 @@
+# Program to find the greatest number among 5 numbers
+
+print("Enter five numbers:")
+
+try:
+    n1 = float(input("Enter number 1: "))
+    n2 = float(input("Enter number 2: "))
+    n3 = float(input("Enter number 3: "))
+    n4 = float(input("Enter number 4: "))
+    n5 = float(input("Enter number 5: "))
+
+    greatest = n1
+
+    if n2 > greatest:
+        greatest = n2
+    if n3 > greatest:
+        greatest = n3
+    if n4 > greatest:
+        greatest = n4
+    if n5 > greatest:
+        greatest = n5
+
+    print("The greatest number is:", greatest)
+
+except ValueError:
+    print("Invalid input! Please enter numeric values only.")
